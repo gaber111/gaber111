@@ -70,15 +70,15 @@
 
 ```bash
 $ whoami
-> Ahmed Gaber | Web Developer & Founder
+Ahmed Gaber | Web Developer & Founder
 
 $ cat about.txt
-> Student  : Faculty of Computers & Information, Mansoura University
-> Role     : Founder of a Marketing Agency
-> Mindset  : Build -> Ship -> Learn -> Improve
+Student  : Faculty of Computers & Information, Mansoura University
+Role     : Founder of a marketing agency
+Mindset  : Build -> Ship -> Learn -> Improve
 
 $ status
-> Open to collaborations, freelance projects, and new ideas
+Open to collaborations, freelance projects, and new ideas
 ```
 
 ---
@@ -89,7 +89,7 @@ $ status
 
 <div align="center">
 
-<img src="tools.svg" width="720" alt="Bootstrap, JavaScript, Visual Studio, Notion, Figma, C#, C, HTML5, CSS3, Python, .NET, Node.js, PHP, PowerShell" />
+<img src="tools.svg" width="538" alt="Bootstrap, JavaScript, Visual Studio, Notion, Figma, C#, C, HTML5, CSS3, Python" />
 
 </div>
 
@@ -114,71 +114,73 @@ $ status
 > 👇 Click any project to expand its details.
 
 <details open>
-<summary><b>🌙 Gaber Group · Ramadan Kareem</b> — a Ramadan imsakiyah app built for an advertising company</summary>
+<summary><b>🌙 سِراج — an Arabic daily companion: prayer times, Ramadan, Qur'an and adhkar</b></summary>
 
 <br/>
 
-- 🕌 Prayer times for all five prayers, with the **adhan** and prayer reminders
-- 🔔 **Notifications** so users never miss a prayer
-- 📅 A full Ramadan **calendar**: suhoor, iftar, taraweeh and tahajjud times
-- 📻 **Live Quran radio**, streaming directly inside the app
-- 📍 Choose your **country or location** to get accurate times
+- 🕌 Prayer times for Egypt with a countdown to the next prayer, and a local fallback that keeps working when the network drops
+- 📅 A full Ramadan mode: the month's imsakiyah, suhoor and iftar, printable and exportable as PDF or calendar
+- 📖 Qur'an with tafsir, a daily wird, bookmarks and several reciters
+- 📿 Adhkar for morning and evening, an electronic tasbih, and a du'a space
+- 🧭 An Islamic advisor that answers with its source, built on more than 30,000 documents and 150 hand-written answers
 
-🔗 [View on GitHub](https://github.com/gaber111/Gaber_Group_RamadanKareem) <!-- TODO: confirm repo name / add Live Demo -->
+🔗 [Live site](https://siraj-muslim.pages.dev) · [Code](https://github.com/gaber111/siraj)
 
 </details>
 
 <details>
-<summary><b>✋ Camera Draw</b> — draw in the air with your finger</summary>
+<summary><b>🛍️ El Ghazaly — a live storefront for a women's clothing shop in Mansoura</b></summary>
 
 <br/>
 
-- 📷 Opens your **camera live** and tracks your hand in real time
-- ☝️ **Open finger** to draw, **closed finger** to stop
-- 🖐️ **Open palm** and move it to erase what you drew
-- 🎨 Pick any **color** and **brush size**, all live in front of the camera
-- 🧒 Made for kids and for learning through play
+- 👗 500 products with sizes, colours, stock, sale prices and galleries
+- 🛒 Cart, wishlist, coupons, delivery fees by governorate, and cash on delivery
+- 📦 Order tracking with a PDF invoice, and browser push on every status change
+- ⭐ Customer reviews that only appear after moderation, with the shop's reply underneath
+- 📱 Arabic and English with a real RTL layout, built to load fast on a phone
 
-🔗 [View on GitHub](https://github.com/gaber111/Camera-Draw) <!-- TODO: confirm repo name / add Live Demo -->
+🔗 [Live store](https://el-ghazaly.pages.dev) · [Code](https://github.com/gaber111/el-ghazaly)
 
 </details>
 
 <details>
-<summary><b>🔤 FRANKO</b> — Arabic ⇄ Franco translator</summary>
+<summary><b>🧭 El Ghazaly dashboard — the shop's back office</b></summary>
 
 <br/>
 
-- 🔁 Translate from **Arabic to Franco** and back, both directions
-- ⚡ Instant results while you type
+- 📦 Orders, reviews, coupons, products and customers in one place
+- 👥 Staff, shifts and per-role permissions, enforced on the server
+- 📊 Sales reports, a live visitor count and a change log
 
-🔗 [View on GitHub](https://github.com/gaber111/FRANKO) <!-- TODO: confirm repo name / add Live Demo -->
+🔒 It sits behind a login, so the link opens the sign-in page.
+
+🔗 [Live](https://el-ghazaly-admin.pages.dev) · [Code](https://github.com/gaber111/el-ghazaly-admin)
 
 </details>
 
 <details>
-<summary><b>💈 H-Parber</b> — online booking for a barbershop</summary>
+<summary><b>📝 Gaber Group team application — the form and its admin panel</b></summary>
 
 <br/>
 
-- 📆 Customers **book their slot** online in a few taps
-- 💬 The shop instantly receives a **message** with the customer's name and time
-- 🧩 Built for a real barbershop, to replace phone calls and paper notes
+- 🧾 An application form for the founding team, Arabic and right-to-left
+- 🗂️ An admin page to read what came in
+- 🎨 Tailwind CSS, no build step, hosted on GitHub Pages
 
-🔗 [View on GitHub](https://github.com/gaber111/H-Parber) <!-- TODO: confirm repo name / add Live Demo -->
+🔗 [Live form](https://gaber111.github.io/gaber-form/form/) · [Code](https://github.com/gaber111/gaber-form)
 
 </details>
 
 <details>
-<summary><b>💌 LOVE</b> — a private, password-protected gift website</summary>
+<summary><b>✅ Task CIS — a counter and a to-do list in one page</b></summary>
 
 <br/>
 
-- 🔐 Opens only with a **secret password**, even the developer doesn't know it
-- 🖼️ Photos and shared memories
-- 🎵 Songs, messages and confessions
-- 🎁 The giver chooses exactly what goes inside, and I build it
+- 🌗 Dark and light themes, Arabic and English with full RTL
+- 🖱️ Drag-and-drop tasks that stay saved in the browser
+- 🪶 Vanilla HTML, CSS and JavaScript, no dependencies
 
-🔒 *Private project: the code and content stay private.*
+🔗 [Live demo](https://gaber111.github.io/Task-CIS/) · [Code](https://github.com/gaber111/Task-CIS)
 
 </details>
 
